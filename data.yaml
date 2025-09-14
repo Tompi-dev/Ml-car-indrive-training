@@ -1,0 +1,14 @@
+train: C:\Yolo\CarClean\train
+val: C:\Yolo\CarClean\valid
+test: ../test/images
+
+
+nc: 3
+names: ['dent', 'dirt', 'scratch']
+
+roboflow:
+  workspace: carpro
+  project: car-scratch-and-dent
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/carpro/car-scratch-and-dent/dataset/2
